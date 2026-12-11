@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  background: #f5f6f8;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  width: min(100% - 3rem, 64rem);
+  margin: 0 auto;
+  padding: clamp(4rem, 15vh, 10rem) 0;
+}
+
+.eyebrow {
+  color: #3651a5;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+h1 {
+  max-width: 14ch;
+  margin: 1.5rem 0;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+p {
+  line-height: 1.6;
+}
